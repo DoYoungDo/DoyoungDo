@@ -52,6 +52,26 @@ Develop product **HBuilderX** <a href="https://www.dcloud.io/hbuilderx.html"><im
                 <img width="32px" src="./README/hbuilder.png">
             </td>
         </tr>
+        <tr style="border: none;text-align: center; vertical-align: middle;">
+            <td style="border: none;">
+                <img width="32px" src="https://cdn.svglogos.dev/logos/cursor-icon.svg">
+            </td>
+            <td style="border: none;">
+                <img width="32px" src="https://cdn.svglogos.dev/logos/claude-code.svg">
+            </td>
+            <td style="border: none;">
+                <img width="32px" src="https://cdn.svglogos.dev/logos/codex-dark.svg">
+            </td>
+            <td style="border: none;">
+                <img width="32px" src="https://cdn.svglogos.dev/logos/kiro.svg">
+            </td>
+            <td style="border: none;">
+                <img width="32px" src="https://cdn.svglogos.dev/logos/deepseek-icon.svg">
+            </td>
+            <td style="border: none;">
+                <img width="32px" src="https://cdn.svglogos.dev/logos/openai-icon.svg">
+            </td>
+        </tr>
     </tbody>
 </table>
 
